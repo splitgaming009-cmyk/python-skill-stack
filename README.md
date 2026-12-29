@@ -1,12 +1,23 @@
 # Python Skill Stack
 
-This is a "skills map" for my knowledge in python. Assessed by AI. Every Task clears some concepts. I planned to keep 12 tasks in total and all the tasks will test some concrete concepts. 
+## Overview
 
-Each task will have a README and the Code(solution). The README will include the task to be done, concepts tested, my program, explanation for the code and AI assessment. 
+This repository "python-skills-stack" is an assessment for my current understanding of **python** — a high level programming language.
 
-This assessment will include a remark by the AI on the basis of my current knowledge tested by my program and explanation. The remarks can be — SOLID / SHAKY / GAP. The AI assessment will also include a review and where the gaps are in one line.
+## Tasks
+
+There will be **15 tasks** in total that would test different concepts , edge cases and will expose gaps.
+Each task will have a README and the Python Code. The README will include a heading (task number and one line heading), concepts tested, the task to be done, my program, example output, explanation for the code and an AI assessment. 
+
+## Contribution of AI and Assessment 
+
+An AI will be used to get concrete , meaningful tasks that will stress test my knowledge, and give the assessment on the basis of my code and explanation.
+
+The assessment will include a **remark** and a **review*". The remark can be — **SOLID / SHAKY / GAP**. The review will be detailed (what was good , gap , concepts to study).
 
 **NOTE:** This is just an Assessment to check my current knowledge. Gaps can be there as I myself will be solving the problems for the first time.
 
-Today: Dec 19, 2026  
+**Starting Date:** 19/12/2026
+**Deadline:** 10/01/2027
+
 ~ Devansh (Author), 16
