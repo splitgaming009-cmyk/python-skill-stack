@@ -20,19 +20,21 @@ def unique_sorted(names) :
     for i in names : 
         lowered_names.append(i.lower())
     dedupe = set(lowered_names) #deduplication
-    return sorted(dedupe) 
+    return sorted(dedupe)
 
-#func to get a dictionary of duplicate names with their counts    
+#func to get a dictionary of duplicted names with their counts    
 def count_dupes(names) :
     final_dic = {}
-    lowered_names = unique_sorted(names)
+    lowered_names = []
+    for i in names :
+        lowered_names.append(i.lower())
+    dedupe = set(lowered_names)
     for j in dedupe :
         count = lowered_names.count(j)
         if count > 1 :
             final_dic[j] = count
     return final_dic
-    In the second function i.e. count_dupes(names) we are repeating the process
-
+    
 #use the func to get results    
 print(unique_sorted(names))      
 print(count_dupes(names))
@@ -48,13 +50,26 @@ Enter a list : ["ana", "ben", "ana", "cara", "ben", "dan"]
 ```
 
 ## Explanation
+In this program at first we asked for a list from the user and the eval() function will get a list and store it in "names".
 
-In this program at first we asked for a list from the user and the eval() function will get a list and store it in "names" 
-Our first function is unique_sorted(names)
-Here we are creating a new dictionary "lowered_names" and running a loop to pick every item from the user's list , lower it and append it into our new list 
-Lowering the list was important because a set wood treat "dev" and "Dev" as different items , so to avoid this while deduplication (removing the duplicates) we have set everything into lower 
-A set only take unique elements and don't include the duplicates 
-After this we sort our set "dedupe" alphabetically using the sorted () function that returns a new list sorted according to ASCII
+Our first function is unique_sorted(names).
+Here we are creating a new dictionary "lowered_names" and running a loop to pick every item from the user's list , lower it and append it into our new list.
+
+Lowering the list was important because a set would treat "dev" and "Dev" as different items , so to avoid this while deduplication (removing the duplicates) we have to set every element to lower case.
+
+A set only take unique elements and cancel the duplicates.
+
+After this we sort our set "dedupe" alphabetically using the sorted () function that returns a new list sorted according to ASCII.
+
+In the second function i.e. count_dupes(names) we are doing the same process as we did in the first function to get a list of lowered names and deduplicate it.
+
+Now we have a set in "dedupe".
+Here we start another loop and pick every element from this set and check how many times it occurred in the lowered list to pick the items that occurred more than once by adding a conditional.
+
+Count is calculated only once.
+
+In the dictionary we add the item that occurred more than once as the key and the number of times i.e. the count as the value and finally return the final_dic.
+
 
 ## AI Assessment
 
